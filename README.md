@@ -51,3 +51,7 @@ Cada cambio en `main` pasa las pruebas y se publica en GitHub Pages.
 La primera versión era un libro de Excel con macros VBA: un temporizador con botones de Iniciar, Pausar
 y Finalizar que anotaba cada paro en una hoja. Esta versión conserva el mismo flujo como aplicación web, con
 resumen visual, turnos y productos configurables, y funciona en cualquier dispositivo.
+
+## Licencia
+
+Código privado. Todos los derechos reservados: se puede ver como muestra de trabajo, pero no copiar ni usar sin permiso. Ver [LICENSE](LICENSE).
